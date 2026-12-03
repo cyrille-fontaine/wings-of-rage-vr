@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wings of Rage Privacy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE formal document, calm and plain
+   IDEA a printed notice slipped into a game box: one clear verdict, then the fine detail
+   PICTURE a large "nothing collected" verdict panel with a small biplane emblem
+   COLOUR white ground, ink #14110f, ultramarine #1d2bd8; night #0d0e18
+   TYPE Spectral for headings, Inter for text
+   LAYOUT one reading column, verdict panel at the top, language switch top right */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d0e18);--ink:light-dark(#14110f,#eceaf4);--soft:light-dark(#5b5866,#a9a7b8);--blue:light-dark(#1d2bd8,#8f99ff);--panel:light-dark(#eef0ff,#171a33);--rule:light-dark(#d9dbe6,#2a2d47)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+.wrap{max-width:760px;margin:0 auto;padding:clamp(28px,5vw,64px) max(5vw,16px) 56px}
+header{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
+h1,h2{font-family:Spectral,Georgia,serif;letter-spacing:-.02em;line-height:1.08;text-wrap:balance}
+h1{font-size:clamp(32px,6vw,48px);margin:0 0 6px}
+h2{font-size:24px;margin:40px 0 10px}
+.meta{color:var(--soft);margin:0;font-size:15px}
+.lang{display:flex;border:1px solid var(--rule);border-radius:999px;padding:3px}
+.lang a{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border-radius:999px;color:var(--ink);text-decoration:none;font-weight:600;font-size:14px}
+.lang a[aria-current=true]{background:var(--blue);color:#fff}
+.lang a:focus-visible,a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.verdict{margin:32px 0 8px;background:var(--panel);border-radius:14px;padding:clamp(22px,4vw,36px);display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(16px,3vw,32px);align-items:center}
+.verdict svg{width:clamp(72px,14vw,120px);height:auto;color:var(--blue)}
+.verdict p{margin:0}
+.big{font-family:Spectral,Georgia,serif;font-weight:700;font-size:clamp(26px,4.6vw,38px);line-height:1.1;letter-spacing:-.02em;margin-bottom:8px!important}
+ul{padding-left:1.2em}
+li{margin:6px 0}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:15px}
+th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600}
+td:last-child{white-space:nowrap;font-weight:600}
+a{color:var(--blue)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--rule);color:var(--soft);font-size:14px}
+[data-lang]{display:none}
+body.en [data-lang=en],body.fr [data-lang=fr]{display:block}
+@media(max-width:600px){.verdict{grid-template-columns:minmax(0,1fr)}table{font-size:14px}}
+</style>
+</head>
+<body class="en">
+<div class="wrap">
+<header>
+  <div>
+    <h1>Wings of Rage<br>Privacy Policy</h1>
+    <p class="meta" data-lang="en">Meta Quest version · Effective 3 December 2026</p>
+    <p class="meta" data-lang="fr">Version Meta Quest · En vigueur le 3 décembre 2026</p>
+  </div>
+  <nav class="lang" aria-label="Language">
+    <a href="#en" id="lang-en">English</a>
+    <a href="#fr" id="lang-fr">Français</a>
+  </nav>
+</header>
+
+<div class="verdict">
+  <svg viewBox="0 0 120 80" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="18" y="14" width="84" height="8" rx="3" fill="currentColor" fill-opacity=".18"/>
+    <rect x="18" y="44" width="84" height="8" rx="3" fill="currentColor" fill-opacity=".18"/>
+    <path d="M40 22v22M80 22v22"/>
+    <path d="M28 40c10-8 54-8 66 0c-12 8-56 8-66 0z" fill="currentColor" fill-opacity=".35"/>
+    <path d="M94 40l12-6v12z" fill="currentColor"/>
+    <circle cx="24" cy="40" r="3" fill="currentColor"/>
+    <path d="M20 30v20"/>
+    <path d="M56 58l-6 10M66 58l6 10M46 70h30"/>
+  </svg>
+  <div>
+    <div data-lang="en">
+      <p class="big">We collect no data about you.</p>
+      <p>The Meta Quest version of Wings of Rage does not collect, transmit or share any personal data or usage data. There are no accounts, no analytics, no advertising and no tracking.</p>
+    </div>
+    <div data-lang="fr">
+      <p class="big">Nous ne collectons aucune donnée vous concernant.</p>
+      <p>La version Meta Quest de Wings of Rage ne collecte, ne transmet et ne partage aucune donnée personnelle ni aucune donnée d'utilisation. Pas de compte, pas de statistiques, pas de publicité, pas de suivi.</p>
+    </div>
+  </div>
+</div>
+
+<article data-lang="en">
+  <h2>What the game does not do</h2>
+  <ul>
+    <li>It does not ask for your name, email address, age, location or any other personal information.</li>
+    <li>It does not record how you play (levels, scores, play time, crashes) and does not send such information anywhere.</li>
+    <li>It contains no advertising, no third-party analytics and no tracking tools.</li>
+    <li>It does not use the headset's cameras, microphone, hand tracking, eye tracking or passthrough.</li>
+    <li>It does not sell, rent or share data with anyone, because it has none.</li>
+  </ul>
+
+  <h2>What stays on your headset</h2>
+  <p>To let you continue your campaign, the game keeps two small files in its own private storage on your headset. They never leave the device.</p>
+  <table>
+    <thead><tr><th>File</th><th>Contents</th><th>Leaves the headset</th></tr></thead>
+    <tbody>
+      <tr><td>Saved game</td><td>Current island, money earned, aircraft upgrades, campaign completed</td><td>Never</td></tr>
+      <tr><td>Settings</td><td>Language, volume, control options</td><td>Never</td></tr>
+    </tbody>
+  </table>
+  <p>Neither file identifies you. The developer has no access to them.</p>
+
+  <h2>Deleting your data</h2>
+  <p>Since nothing is collected, the developer holds no data about you and there is nothing to request. To erase the saved game and settings on your headset, uninstall Wings of Rage, or clear the app's storage in the headset's settings.</p>
+
+  <h2>Meta and the Meta Horizon Store</h2>
+  <p>Your Meta account, purchases, the Meta Horizon Store and the headset's operating system are run by Meta, not by the developer of this game. Their handling of data is described in <a href="https://www.meta.com/legal/privacy-policy/">Meta's privacy policy</a>.</p>
+
+  <h2>Children</h2>
+  <p>The game collects no information from anyone, including children.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If a future update ever changes what the game collects, this page will be updated before that update is released, with a new effective date.</p>
+
+  <h2>Contact</h2>
+  <p>For any question about this policy, use the developer support contact shown on the Wings of Rage page of the Meta Horizon Store.</p>
+</article>
+
+<article data-lang="fr">
+  <h2>Ce que le jeu ne fait pas</h2>
+  <ul>
+    <li>Il ne vous demande ni nom, ni adresse e-mail, ni âge, ni localisation, ni aucune autre information personnelle.</li>
+    <li>Il n'enregistre pas votre façon de jouer (niveaux, scores, temps de jeu, plantages) et n'envoie ces informations nulle part.</li>
+    <li>Il ne contient ni publicité, ni outil de statistiques tiers, ni outil de suivi.</li>
+    <li>Il n'utilise ni les caméras du casque, ni le micro, ni le suivi des mains ou des yeux, ni le passthrough.</li>
+    <li>Il ne vend, ne loue et ne partage aucune donnée, puisqu'il n'en possède aucune.</li>
+  </ul>
+
+  <h2>Ce qui reste sur votre casque</h2>
+  <p>Pour vous permettre de reprendre votre campagne, le jeu conserve deux petits fichiers dans son espace de stockage privé, sur votre casque. Ils ne quittent jamais l'appareil.</p>
+  <table>
+    <thead><tr><th>Fichier</th><th>Contenu</th><th>Quitte le casque</th></tr></thead>
+    <tbody>
+      <tr><td>Sauvegarde</td><td>Île en cours, argent gagné, améliorations de l'avion, campagne terminée</td><td>Jamais</td></tr>
+      <tr><td>Réglages</td><td>Langue, volume, options de contrôle</td><td>Jamais</td></tr>
+    </tbody>
+  </table>
+  <p>Aucun de ces fichiers ne vous identifie. Le développeur n'y a pas accès.</p>
+
+  <h2>Suppression de vos données</h2>
+  <p>Comme rien n'est collecté, le développeur ne détient aucune donnée vous concernant et il n'y a rien à demander. Pour effacer la sauvegarde et les réglages de votre casque, désinstallez Wings of Rage, ou effacez le stockage de l'application dans les paramètres du casque.</p>
+
+  <h2>Meta et le Meta Horizon Store</h2>
+  <p>Votre compte Meta, vos achats, le Meta Horizon Store et le système du casque sont gérés par Meta, et non par le développeur de ce jeu. Leur traitement des données est décrit dans la <a href="https://www.meta.com/legal/privacy-policy/">politique de confidentialité de Meta</a>.</p>
+
+  <h2>Enfants</h2>
+  <p>Le jeu ne collecte aucune information, ni auprès des enfants, ni auprès de personne d'autre.</p>
+
+  <h2>Modifications de cette politique</h2>
+  <p>Si une mise à jour devait un jour changer ce que le jeu collecte, cette page serait modifiée avant la sortie de cette mise à jour, avec une nouvelle date d'entrée en vigueur.</p>
+
+  <h2>Contact</h2>
+  <p>Pour toute question sur cette politique, utilisez le contact d'assistance du développeur indiqué sur la page de Wings of Rage dans le Meta Horizon Store.</p>
+</article>
+
+<footer>
+  <span data-lang="en">Wings of Rage · Meta Quest version</span>
+  <span data-lang="fr">Wings of Rage · Version Meta Quest</span>
+</footer>
+</div>
+<script>
+{
+  const set = () => {
+    const fr = location.hash === '#fr' || (location.hash !== '#en' && (navigator.language || '').toLowerCase().startsWith('fr'));
+    document.body.className = fr ? 'fr' : 'en';
+    document.documentElement.lang = fr ? 'fr' : 'en';
+    document.getElementById('lang-en').setAttribute('aria-current', String(!fr));
+    document.getElementById('lang-fr').setAttribute('aria-current', String(fr));
+  };
+  window.addEventListener('hashchange', set);
+  set();
+}
+</script>
+</body>
+</html>
